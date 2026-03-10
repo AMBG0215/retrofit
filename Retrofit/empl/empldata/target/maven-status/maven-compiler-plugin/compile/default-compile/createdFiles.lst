@@ -1,0 +1,6 @@
+com\gabriel\emplms\model\Product.class
+com\gabriel\emplms\repository\ProductDataRepository.class
+com\gabriel\emplms\entity\ProductData.class
+com\gabriel\emplms\service\ProductService.class
+com\gabriel\emplms\transform\TransformProductServiceImpl.class
+com\gabriel\emplms\transform\TransformProductService.class
